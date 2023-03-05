@@ -1,0 +1,24 @@
+
+1. Declaring  const with null check in type script. we use question mark after data to check if data is null - data?.title
+ const title= data?.title || '';
+
+2. Declare with the type name
+ let title : string;
+ let num : number;
+ let something : any'
+
+3. declaring type of object and returning that obeject 
+ type contentProp = object; 
+ let component:contentprop = {}; function() component = newData; return component
+
+4. transforming api response
+ export const transformFunction = (response : any){
+type contentProp = object; 
+ let component:contentprop = {};
+
+
+
+}
+
+
+
