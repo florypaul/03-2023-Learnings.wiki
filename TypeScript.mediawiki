@@ -11,7 +11,7 @@
  type contentProp = object; 
  let component:contentprop = {}; function() component = newData; return component
 
-4. transforming api response
+4. transforming api response and return an object
 
  formatData = transFormFunction(data);
  setApiData(formatData);
@@ -41,5 +41,18 @@
 
 }
 
-
+5. transForm data and return an array
+export const transformFunction = (response : any){
+ type contentProp = object; 
+ let component:contentprop = {};
+ Object.keys(response).forEach((elements)=>{
+ const { title, text, name }= response[elements]; //destructure
+ if(name==='something){
+   const transFormResponse = {
+ firstname : name,
+ title: title,
+ messge: text,
+ }
+ component= transFormResponse;
+ };
 
