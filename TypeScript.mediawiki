@@ -43,16 +43,15 @@
 
 5. transForm data and return an array
 export const transformFunction = (response : any){
- type contentProp = object; 
- let component:contentprop = {};
- Object.keys(response).forEach((elements)=>{
- const { title, text, name }= response[elements]; //destructure
+ type contentProp = { name: string, age: number, tasks: any}; 
+ let component:contentprop = [];
+ response.forEach((elements:contentProp)=>{
  if(name==='something){
    const transFormResponse = {
  firstname : name,
- title: title,
- messge: text,
+ age: age,
+ tasks: text,
  }
- component= transFormResponse;
+ component.push({name: some, transForm: something});
  };
 
