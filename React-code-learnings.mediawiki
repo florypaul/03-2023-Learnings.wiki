@@ -1,0 +1,34 @@
+1. switch cases (Try using switch cases instead of multiple if else statements) 
+
+ switch(responseData.pagename){
+   case (category_page):{
+     // your operations
+     break
+  }
+ case (product_page){
+  // your operations
+     break;
+  }
+ }
+
+2. switch(true) - when you don't have a condition check and still have multiple if else statements then use switch(true) 
+ switch(true){
+   case (category_page):{
+     // your operations
+     break
+  }
+ case (product_page){
+  // your operations
+     break;
+  }
+ }
+
+3. use ternary operators where you have a single if else 
+ const newData = typeName==='Brewer' ? apiData : apidata.data.collections;
+
+4. Use colors, bgcolors, font names, and text/content coming from a constant file always
+
+5. Create Utility files for keeping all the major functional changes
+
+
+
