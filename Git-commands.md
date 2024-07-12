@@ -1,8 +1,17 @@
-### Git commands
+### Git commands - try using Git Cli https://git-scm.com/book/en/v2/Getting-Started-The-Command-Line
 
 #### Create a new branch
 git checkout -b "enter branch-name"
 ***
+
+### Git pull and merge from a different branch
+git pull origin different-branch-name
+
+### to omit verify
+git push --no-verify
+
+### Lint fix
+npm run lint -- --fix
 
 
 #### If you want create a new branch to retain commits you created, you may do so by using -c
